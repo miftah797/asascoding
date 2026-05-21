@@ -1,0 +1,19 @@
+body
+{
+    background-color: brown;
+    background-image:url(well.png);
+}
+.brbr
+{
+    margin: 50px;
+    margin-top: 70px;
+    margin-right: 50px;
+    font-size: 35px;
+    color:white;
+}
+.skibbiddih
+{
+    display: flex;
+    justify-content: space-between;
+    color:orange;
+}

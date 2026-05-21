@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kopikuy</title>
+    <style>
+         body
+        {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f9;
+        }
+        header
+        {
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+        .nama
+        {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+        .shimmer
+        {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer::before
+        {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(153, 145, 145, 0.6), transparent);
+            animation: shimmer 1.5s infinite;
+        }
+        .box
+        {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+        }
+        .box:hover
+        {
+            transform: perspective(1000px) rotateY(8deg) scale(1.05);
+            transition: 0.4s;
+        }
+        .warna
+        {
+            background: whitesmoke;
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Apa Kata Mereka?</h1>
+    <p>Kami Berikan Fakta Dan Data Karena Kepuasan Konsumen Selalu Nomor 1 Untuk Kami</p>
+    </header>
+    <section class="nama">
+
+        <div class="box">
+            <div class="shimmer"></div>
+            <div class="warna"></div>
+            <h3>Benny Oktavian</h3>
+            <h4>Mahasiswa</h4>
+            <p>"Perdana kesini langsung merasa cocok dari segi tempat<br>
+            dan rasa baristanya ramah dan pelayanannya maksimal,<br>
+            tidak sungkan bertanya keinginan pengunjung,"</p>
+        </div>
+
+        <div class="box">
+            <div class="shimmer"></div>
+            <div class="warna"></div>
+            <h3>Rena Oktaviana</h3>
+            <h4>Karyawan swasta</h4>
+            <p>"Asik buat santai sama temen2, tempatnya nyaman dan yang<br>
+            bikin seru banyak game2nya yg bs dimainkan bareng<br>
+            tmn2/saudara,menunya enak2 pokoknya recommend<br>
+            banget deh tempatnya wajib cobain guyss!!!! pelayanannya<br>
+            ramah banget disini..."</p>
+        </div>
+
+        <div class="box">
+            <div class="shimmer"></div>
+            <div class="warna"></div> 
+            <h3>Bagas Renaldo</h3>
+            <h4>Dosen</h4>
+            <p>"Tempatnya nyaman sekali pasti kalo kalian dateng betah,<br>
+            selain tempat yg nyaman tata pelayanannya good<br>
+            banget...dan kalian yang datang ke kopi kuy jangan<br>
+            lewatkan permainan yang disediakan oleh kopi kuy,<br>
+            banyak banget gamenya"</p>
+        </div>
+
+    </section>
+</body>
+</html>

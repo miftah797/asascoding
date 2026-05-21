@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+background-color: black;
+font-family:Arial, Helvetica, sans-serif;
+display: flex;
+justify-content:center ;
+align-items: center;
+
+}
+
+/* Container */
+.slider {
+    width: 2000px;
+    height: 750px;
+    overflow: hidden;
+    position:relative;
+    border-radius: 17px;
+    background: yellow;
+    box-shadow: 0 15px 30px grey;
+
+}
+
+.slides{
+    display:flex;
+    width:300%;
+    height:100%;
+    transition: margin-left 0.5s ease;
+}
+
+.slide {
+    width: 33.3333%;
+    height: 100%;
+    flex-shrink: 0;
+    color: blue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    text-align: left;
+    border: 2px solid gray;
+    font-size: 25px;
+}
+
+.s1 {
+    background-image: url(Dog\ 1.png);
+    color: white;
+}
+.s2 {
+    background-image: url(Dog\ 2.png);
+    color: black;
+}
+.s3 {
+    background-image: url(Dog\ 3.png);
+    color: white;
+}
+
+input {
+    display: none;
+}
+
+.navigation {
+    position: absolute;
+    bottom:15px;
+    width:100%;
+    display: flex;
+    justify-content: left;
+    gap:20px;
+}
+.navigation label {
+    width:15px;
+    height: 15px;
+    background: black;
+    border-radius: 50%;
+    cursor:pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+.navigation label:hover {
+    opacity: 1;
+}
+
+#slide1:checked ~ .slides {
+   margin-left: 0;
+}
+#slide2:checked ~ .slides {
+    margin-left:-100%;
+}
+
+#slide3:checked ~ .slides {
+    margin-left:-200%;
+}
+
+#slide1:checked ~ .navigation label:nth-child(1),
+#slide2:checked ~ .navigation label:nth-child(2),
+#slide3:checked ~ .navigation label:nth-child(3) {
+
+    opacity: 1;
+}
+.text 
+    {
+       border: 2px solid orange;
+       width: 350px;
+       height: 300px;
+        text-align: center;
+        margin: 200px 450px 150px;
+        border-radius: 10px;
+    }
+ 

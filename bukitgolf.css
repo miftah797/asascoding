@@ -1,0 +1,189 @@
+*
+*
+{
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body
+{
+    background: black;
+    color: black;
+}
+.p
+{
+    color: green;
+    position: center;
+    font-size: large;
+}
+.site-header
+        {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 25px 48px;
+            z-index: 30;
+            background: linear-gradient(180deg,white,transparent);
+        }
+.hint
+        {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 14px;
+            text-align: center;
+            font-size: 13px;
+            z-index: 40;
+            color: white;
+        }
+.hero
+{
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+.hero-slides
+{
+    display: flex;
+    width: 300%;
+    height: 120%;
+    transition: margin-left 0.8s ease;
+}
+.slides
+{
+    width: 700;
+    height: 5000;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    font-size: large;
+}
+.slide-s1
+{
+    background-image: url(tokokopi.png);
+    height: 500px;
+    text-align: center;
+    padding: 200px;
+    font-size: large;
+    color: white;
+}
+.hero-slides::after
+{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: black;
+}
+.hero-content
+{
+    position: absolute;
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    z-index: 1;
+}
+.hero-content h1
+{
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+.hero-content p
+{
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: white;
+}
+.hero-nav
+{
+    position: absolute;
+    bottom: 40px;
+    left: 8%;
+    display: flex;
+    gap: 12px;
+}
+.hero-nav label
+{
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.5;
+    cursor: pointer;
+}
+#h1:checked ~ .hero-nav label:nth-child(1)
+#h2:checked ~ .hero-nav label:nth-child(2)
+#h3:checked ~ .hero-nav label:nth-child(3)
+{
+    opacity: 1;
+}
+.hero {
+  min-height: 68vh;
+  background-size: cover;
+  background-position: center;
+  position: center;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+}
+.hero-cta {
+  display: inline-flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+.btn.outline {
+  border: 1.8px solid #62d07e;
+  color: #62d07e;
+  background: transparent;
+}
+.btn.filled {
+  background: rgba(98,208,126,0.12);
+  border: 1px solid rgba(98,208,126,0.4);
+  color: #c8ffd9;
+}
+.btn.y {
+  background: rgba(98,208,126,0.12);
+  border: 1px solid rgba(98,208,126,0.4);
+  color: #c8ffd9;
+}
+.galeri
+{
+    background-image: no-repeat;
+}
+.g1
+{
+    background-image: url(kopi.png);
+}
+.g2
+{
+    background-image:url(kopi2.png);
+}
+.g3
+{
+    background-image: url(kopi3.png);
+}
+.g4
+{
+    background-image: url(kopi4.png);
+}
+.g5
+{
+    background-image: url(tokokopi.png);
+}
+.ijo
+{
+    color: green;
+}
+.ij
+{
+    color: green;
+}
+.i
+{
+    color: green;
+}

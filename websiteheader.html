@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coffee shop</title>
+    <style>
+        *
+        {
+            box-sizing: border-box;
+        }
+        body
+        {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: white;
+            background: black;
+        }
+        .site-header
+        {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 25px 48px;
+            z-index: 30;
+            /* deg itu adalah derajat di dalam css */
+            background: linear-gradient(180deg,brown,transparent);
+        }
+        .brand
+        {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 45px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .nav
+        {
+            display: flex;
+            /* gap itu adalah memisahkan karakter/text */
+            gap: 20px;
+            align-items: center;
+            font-weight: 600;
+        }
+        .nav a
+        {
+            color: antiquewhite;
+            text-decoration: none;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav a.active
+        {
+            color: azure;
+        }
+        .nav a::after
+        {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            top: 0;
+            width: 3px;
+            height: 2px;
+            background: yellow;
+            transition: width 0.3s ease;
+        }
+        .nav a:hover
+        {
+            color: red;
+        }
+        .nav a:hover::after
+        {
+            width:100%;
+        }
+        .hero
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 160px 28px 80px;
+            background-image: url(kopi.png);
+            background-size: cover;
+            background-position: center center;
+            position: relative;
+        }
+        .hero::before
+        {
+            content: "";
+            position: absolute;
+            background: black;
+            z-index: 0;
+            inset: 0;
+        }
+        .hero-inner 
+        {
+            position: relative;
+            /* z-index digunakan untuk garis miring atau diagonal */
+            /* y-index digunakan untuk garis tegak lurus atau vertikal pada index */
+            /* x-index digunakan untuk garis mendatar atau horizontal pada index */
+            z-index: 2;
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto;
+        }
+        .subhead
+        {
+            color: yellow;
+            font-size: 30px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .headline
+        {
+            font-size: 200px;
+            line-height: 0,9;
+            font-weight: 700;
+            letter-spacing: 6px;
+            margin: 12px 0 15px;
+            color: azure;
+            text-transform: uppercase;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        .since
+        {
+            font-size: 40px;
+            font-weight: 700;
+            margin-top: 6px;
+            letter-spacing: 3px;
+        }
+        .hint
+        {
+            position: fixed;
+            left: 0;
+            right: 0;
+            bottom: 14px;
+            text-align: center;
+            font-size: 13px;
+            color: white;
+            z-index: 40;
+
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">koffee</div>
+        <nav class="nav">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Services</a>
+            <a href="">Menu</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" role="banner">
+            <div class="arrow-left"></div>
+            <div class="hero-inner">
+                <div class="subhead">Up Have Been Serving</div>
+                <div class="headline">COFFEE</div>
+                <div class="since">SINCE 1950</div>
+            </div>
+            <div class="arrow-right"></div>
+        </section>
+        <div class="hint">Copyright @2018x</div>
+    </main>
+</body>
+</html>

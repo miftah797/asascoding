@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio</title>
+</head>
+<style>
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html
+{
+    scroll-behavior: smooth ;
+}
+body
+{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.6;
+    background-color: rgb(3, 154, 255);
+    color: rgb(240, 135, 31);
+}
+.container
+{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header
+{
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;   
+    min-height: 70vh;
+    padding: 0 5%;  
+}
+.header-content
+{
+    flex: 1;
+    text-align: center;
+}
+.header-title
+{
+    font-size: 3.5rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+.header-subtitle
+{
+    font-size: 4rem;
+    font-weight: 700;
+    color: white;
+    margin-top: 0;
+}
+.header-subtitle span
+{
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    animation: changetext 3s;
+}
+.header-subtitle span:nth-child(1)
+{
+    animation-delay: 0s;
+}
+.header-subtitle span:nth-child(2)
+{
+    animation-delay: 3s;
+}
+.header-subtitle span:nth-child(3)
+{
+    animation-delay: 6s;
+}
+.header-subtitle span:nth-child(4)
+{
+    animation-delay: 9s;
+}
+@keyframes changetext
+{
+    0%
+    {
+        opacity: 0;
+        transform: translate(100%);
+    }
+    10%
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    25%
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    35%
+    {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+    100%
+    {
+        opacity: 1;
+    }
+}
+.tentang-miftah
+{
+    padding: 100px;
+    background: url(usa.png);
+}
+.tentang-miftahv2
+{
+    padding: 100px;
+    background: url(pemandangan3.png);
+}
+.tentang-miftahv3
+{
+    padding: 100px;
+    background: url(pemandagan4.png);
+}
+.tentang-miftah-content
+{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.about-image-container
+{
+    flex: 1;
+    text-align: center;
+    border: 2px solid black;
+}
+.about-image
+{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px black;
+}
+.about-text-container
+{
+    flex: 2;
+}
+.header-image-container
+{
+    flex: 1;
+    text-align: right;
+    position: relative;
+}
+.header-image
+{
+    width: 50%;
+    max-width: 600px;
+    height: auto;
+    object-fit: cover;
+}
+.header-image-container
+{
+    flex: 1;
+    text-align: right;
+    position: relative;
+}
+.header-image
+{
+    width: 50%;
+    max-width: 600px;
+    height: auto;
+    object-fit: cover;
+}
+.greating
+{
+    color: gray;
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+.section-title
+{
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    position: relative;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+.section-title::after
+{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: orange;
+}
+.slider {
+    width: 700px;
+    height: 300px;
+    overflow: hidden;
+    position:relative;
+    border-radius: 17px;
+    background: yellow;
+    box-shadow: 0 15px 30px grey;
+
+}
+.slides{
+
+    display:flex;
+    width:300%;
+    height:100%;
+    transition: margin-left 0.5s ease;
+}
+.slide {
+    width: 33.3333%;
+    height: 100%;
+    flex-shrink: 0;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px solid gray;
+}
+.s1 {
+    background: url(windah.png);
+    color: white;
+}
+.s2 {
+    background: url(koreaselatan.png);
+    color: white;
+}
+.s3 {
+    background: url(jepang.png);
+    color: white;
+}
+input {
+    display: none;
+}
+.navigation {
+    position: absolute;
+    bottom:15px;
+    width:100%;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    
+}
+.navigation label {
+    width:12px;
+    height:12px;
+    background: white;
+    border-radius: 50%;
+    cursor:pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+.navigation label:hover
+{
+    opacity: 1;
+}
+#slide1:checked ~ .slides
+{
+   margin-left: 0;
+}
+#slide2:checked ~ .slides
+{
+    margin-left:-100%;
+}
+#slide3:checked ~ .slides
+{
+    margin-left:-200%;
+}
+#slide1:checked ~ .navigation label:nth-child(1),
+#slide2:checked ~ .navigation label:nth-child(2),
+#slide3:checked ~ .navigation label:nth-child(3)
+{
+    opacity: 1;
+}
+.bio {
+  list-style: none;
+  margin-bottom: 18px;
+  color: rgba(230,238,240,0.8);
+}
+.bio li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  display: flex;
+  gap: 10px;
+}
+.bio strong { color: rgba(255,255,255,0.9); width: 120px; }
+.site-footer {
+  background: #0b0c0d;
+  padding: 22px 0;
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .hero h1 { font-size: 36px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .photo { order: -1; }
+  .cards { grid-template-columns: 1fr; }
+  .nav { display: none; } /* simple mobile behavior without JS */
+  .site-header { position: relative; top: 0; padding: 14px 0; }
+}
+
+@media (max-width: 420px) {
+  .hero h1 { font-size: 28px; }
+  .brand { font-size: 20px; }
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+  margin-top: 26px;
+}
+.card {
+  background: #0f1113;
+  border: 1px solid rgba(255,255,255,0.03);
+  padding: 22px;
+  border-radius: 12px;
+}
+.card h4 { margin-bottom: 8px; color: #fff; }
+.card p { color: rgba(230,238,240,0.7); font-size: 14px; }
+.nav
+        {
+            display: flex;
+            /* gap itu adalah memisahkan karakter/text */
+            gap: 20px;
+            font-weight: 600;
+            margin-left: 1150px;
+        }
+        .nav a
+        {
+            color: antiquewhite;
+            text-decoration: none;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav a.active
+        {
+            color: azure;
+        }
+        .nav a::after
+        {
+            content: "";
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            top: 0;
+            width: 3px;
+            height: 2px;
+            background: rgb(60, 255, 0);
+            transition: width 0.3s ease;
+        }
+        .nav a:hover
+        {
+            color: black;
+        }
+        .nav a:hover::after
+        {
+            width:100%;
+        }
+        .images
+        {
+            background-image: url(gunung.png);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: large;
+            text-align: justify;
+            color: black;
+            padding: 180px 100px 600px;
+        }
+        .underline-nav
+        {
+            display: flex;
+            gap: 30px;
+        }
+        .underline-nav a
+        {
+            position: relative;
+            color: #eee;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 10px 0;
+            transition: 0.5s ease;
+        }
+        .underline-nav a:hover 
+        {
+            color: aqua;
+        }
+        .underline-nav a::after
+        {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: aqua;
+            transition: width 0.3s ease;
+        }
+        .underline-nav a:hover::after
+        {
+            width: 100%;
+        }
+</style>
+<body>
+    <main>
+        <div id="home" class="images">
+            <h1>Welcome to my portofolio</h1>
+        </div>
+    </main>
+    <header>
+        <div class="header-contant">
+            <nav class="underline-nav">
+                <li><a href="home">Home</a></li>
+                <li><a href="about">About</a></li>
+                <li><a href="services">Services</a></li>
+            </nav>
+            <h1 class="header-title">Hello I'am Miftah</h1>
+            <div class="header-subtitle">
+                <span>halo</span>
+                <span>ini asas coding ku</span>
+                <span>yang sangat keren</span>
+                <span>selamat menikmati.....</span>
+            </div>
+        </div>
+    </header>
+    <section id="about me" class="tentang-miftah">
+        <div class="container">
+            <h3 class="section-title">tentang miftah yang sigma</h3>
+            <div class="tentang-miftah-content">
+                <div class="about-image-container">
+                    <img src="canada.png" alt="" class="about-image">
+                </div>
+                <div class="about-text-container">
+                    <p class="greeting">halo aku miftah</p>
+                    <h4 class="about-headline">aku lagi membuat asas coding semester genap</h4>
+                    <p class="about-description">aku mau membuat porfolio aku sendiri, karena disuruh
+                         sir untuk nilai asas coding, aku keals 7H dan sekolah di igs, 
+                         aku suka pelajaran yang ada hitung hitungan nya, hobi ku bermain game mobile,
+                          sahabat ku di coding epan, umur ku sekarang 13th, 
+                          aku akan mendapatkan nilai bagus ya!, see ya...</p>
+                          <ul class="bio">
+                            <li><strong>Name</strong><span> : Muhammad Miftah Alfatih</span></li>
+                            <li><strong>Age</strong><span> : 13</span></li>
+                            <li><strong>Addres</strong><span> : Palembang, Jakarta</span></li>
+                            <li><strong>Phone Number</strong><span> +62 857-5833-7579</span></li>
+                            <li><strong>Email</strong><span> : miftahfatih@gmail.com</span></li>
+                           </ul>
+
+                </div>
+            </div>
+        </div>
+    </section>
+        <div class="cards">
+                    <div class="card">
+                        <h4>Web Design</h4>
+                        <p>Design modern and responsive website.</p>
+                    </div>
+                    <div class="card">
+                        <h4>UI & UX</h4>
+                        <p>User Experience & interface Design</p>
+                    </div>
+                    <div class="card">
+                        <h4>Branding</h4>
+                        <p>Logo and brand identity design</p>
+                    </div>
+                 </div>
+    </section>
+    <footer class="site-footer">
+        <div class="containeer">
+            <p>2026 Miftah - All Right Reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
